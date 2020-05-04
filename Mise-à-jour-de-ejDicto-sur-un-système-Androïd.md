@@ -7,5 +7,5 @@
 1. Puis validez l'action « effacer et réinitialiser »...
 1. Rafraîchissez maintenant la page de l'application ejDicto : <https://pcardon34.github.io/ejdicto> dans le navigateur.
 1. Vous devriez voir la nouvelle page d'accueil s'afficher..
-1. Vérifiez que vous disposiez bien maintenant de la dernière version : affichez celle-ci via le menu « aide > à propos...
-1. Déroulez le menu de navigation, à gauche, puis sélectionnez le type de l'exercice (dictée ou réécriture)
+1. Vérifiez que vous disposiez bien maintenant de la dernière version : celle-ci est affichée dans le pied de page sur la page d'accueil ou via le menu Aide > à propos.
+1. Déroulez le menu de navigation, à gauche, puis sélectionnez le type de l'exercice (dictée ou réécriture), etc.
